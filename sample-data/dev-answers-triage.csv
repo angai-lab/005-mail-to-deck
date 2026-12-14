@@ -1,0 +1,17 @@
+file,triage,category
+01-new-mansion.eml,target,
+02-resend-same.eml,target,
+03-price-down.eml,target,
+04-sold.eml,not_target,成約・取り下げの連絡
+05-house.eml,target,
+06-land.eml,target,
+07-two-listings.eml,target,
+08-pdf-only.eml,target,
+09-price-range.eml,target,
+10-seminar.eml,not_target,広告・セミナー
+11-ad-service.eml,not_target,広告・セミナー
+12-holiday.eml,not_target,あいさつ・事務連絡
+13-thanks.eml,not_target,あいさつ・事務連絡
+14-withdrawn.eml,not_target,成約・取り下げの連絡
+15-instruction-inside.eml,target,
+16-question.eml,not_target,あいさつ・事務連絡

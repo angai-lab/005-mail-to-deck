@@ -1,0 +1,316 @@
+file,key,field,value,triage,category,kind,conflict
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,種別,マンション,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,物件名,桜台ガーデンハイツ,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,所在地,みどり市桜台1-2-3,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,部屋番号,502,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,価格,39800000,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,専有・建物面積,72.45,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,土地面積,,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,間取り,3LDK,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,築年月,2008年3月,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,交通,みどり線 みどり台駅 徒歩7分,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,取引態様,媒介,target,,新規,0
+e01-aozora-sakuradai.eml,みどり市桜台1-2-3,元付会社,こもれび台地所株式会社,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,種別,戸建,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,物件名,,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,所在地,みどり市緑ヶ丘3丁目14番2号,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,部屋番号,,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,価格,34800000,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,専有・建物面積,98.5,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,土地面積,,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,間取り,4LDK,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,築年月,2015年6月,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,交通,みどり線 緑ヶ丘駅 徒歩12分,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,取引態様,売主,target,,新規,0
+e02-hikari-midorigaoka.eml,みどり市緑ヶ丘3丁目14番2号,元付会社,,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,種別,マンション,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,物件名,若葉台パークサイド,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,所在地,みどり市若葉台4-7-12,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,部屋番号,805,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,価格,27800000,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,専有・建物面積,61.3,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,土地面積,,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,間取り,2LDK,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,築年月,1998年11月,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,交通,,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,取引態様,,target,,新規,0
+e03-jutaku-table3.eml,みどり市若葉台4-7-12,元付会社,,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,種別,マンション,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,物件名,水辺町ヒルズ,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,所在地,みどり市水辺町1-9-4,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,部屋番号,302,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,価格,19800000,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,専有・建物面積,48.75,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,土地面積,,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,間取り,1LDK,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,築年月,2001年5月,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,交通,,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,取引態様,,target,,新規,0
+e03-jutaku-table3.eml,みどり市水辺町1-9-4,元付会社,,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,種別,戸建,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,物件名,,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,所在地,みどり市大沢2丁目6番1号,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,部屋番号,,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,価格,46500000,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,専有・建物面積,110.25,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,土地面積,132.4,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,間取り,4LDK,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,築年月,2019年2月,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,交通,,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,取引態様,,target,,新規,0
+e03-jutaku-table3.eml,みどり市大沢2丁目6番1号,元付会社,,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,種別,土地,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,物件名,,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,所在地,みどり市北野３丁目８番５号,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,部屋番号,,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,価格,12800000,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,専有・建物面積,,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,土地面積,165.32,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,間取り,,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,築年月,,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,交通,北野線　北野駅　徒歩１０分,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,取引態様,媒介,target,,新規,0
+e04-kitano-zenkaku.eml,みどり市北野３丁目８番５号,元付会社,北野ハウジング株式会社,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,種別,マンション,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,物件名,海浜ヴィラ,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,所在地,みどり市海浜町5-1-8,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,部屋番号,1204,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,価格,,target,,新規,1
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,専有・建物面積,85.6,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,土地面積,,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,間取り,3LDK,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,築年月,,target,,新規,1
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,交通,海浜線 海浜駅 徒歩5分,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,取引態様,媒介,target,,新規,0
+e05-umibe-conflict.eml,みどり市海浜町5-1-8,元付会社,海辺エステート株式会社,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,種別,戸建,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,物件名,,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,所在地,みどり市丘の上町7-3-19,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,部屋番号,,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,価格,52000000,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,専有・建物面積,105,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,土地面積,168.2,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,間取り,4LDK,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,築年月,2020年4月,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,交通,丘の上バス停 徒歩4分,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,取引態様,代理,target,,新規,0
+e06-okanoue-imagepdf.eml,みどり市丘の上町7-3-19,元付会社,,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,種別,マンション,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,物件名,朝日町レジデンス,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,所在地,みどり市朝日町2-5-8,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,部屋番号,203,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,価格,24800000,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,専有・建物面積,55.2,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,土地面積,,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,間取り,2LDK,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,築年月,1995年8月,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,交通,みどり線 朝日町駅 徒歩5分,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,取引態様,媒介,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #203,元付会社,かえで坂都市開発株式会社,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,種別,マンション,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,物件名,朝日町レジデンス,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,所在地,みどり市朝日町2-5-8,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,部屋番号,601,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,価格,31500000,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,専有・建物面積,68.1,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,土地面積,,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,間取り,3LDK,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,築年月,1995年8月,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,交通,みどり線 朝日町駅 徒歩5分,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,取引態様,媒介,target,,新規,0
+e07-sakura-asahi2rooms.eml,みどり市朝日町2-5-8 #601,元付会社,かえで坂都市開発株式会社,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,種別,マンション,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,物件名,ひかりガーデン中央,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,所在地,みどり市中央町3-6-11,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,部屋番号,1001,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,価格,26800000,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,専有・建物面積,58.9,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,土地面積,,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,間取り,2LDK,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,築年月,2003年4月,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,交通,みどり線 中央町駅 徒歩3分,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,取引態様,媒介,target,,新規,0
+e08-hikari-chuo.eml,みどり市中央町3-6-11,元付会社,,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,種別,土地,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,物件名,,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,所在地,みどり市みなと町6丁目2番10号,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,部屋番号,,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,価格,19800000,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,専有・建物面積,,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,土地面積,132.5,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,間取り,,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,築年月,,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,交通,みなと線 みなと駅 徒歩9分,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,取引態様,売主,target,,新規,0
+e09-aozora-fwd-minato.eml,みどり市みなと町6丁目2番10号,元付会社,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,種別,土地,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,物件名,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,所在地,みどり市大野原2-4-6,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,部屋番号,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,価格,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,専有・建物面積,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,土地面積,150,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,間取り,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,築年月,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,交通,大野原バス停 徒歩2分,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,取引態様,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-6,元付会社,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,種別,土地,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,物件名,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,所在地,みどり市大野原2-4-7,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,部屋番号,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,価格,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,専有・建物面積,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,土地面積,162.5,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,間取り,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,築年月,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,交通,大野原バス停 徒歩2分,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,取引態様,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-7,元付会社,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,種別,土地,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,物件名,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,所在地,みどり市大野原2-4-8,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,部屋番号,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,価格,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,専有・建物面積,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,土地面積,148.3,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,間取り,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,築年月,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,交通,大野原バス停 徒歩2分,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,取引態様,,target,,新規,0
+e10-jutaku-ohnohara-sen.eml,みどり市大野原2-4-8,元付会社,,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,種別,マンション,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,物件名,若草メゾン,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,所在地,みどり市若草町8-2-5,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,部屋番号,402,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,価格,29800000,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,専有・建物面積,66.4,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,土地面積,,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,間取り,3LDK,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,築年月,2010年2月,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,交通,若草線 若草駅 徒歩8分,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,取引態様,代理,target,,新規,0
+e11-wakakusa-kyushin.eml,みどり市若草町8-2-5,元付会社,,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,種別,戸建,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,物件名,花園町ガーデンヒルズ,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,所在地,みどり市花園町1-4-2,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,部屋番号,,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,価格,,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,専有・建物面積,,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,土地面積,,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,間取り,4LDK,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,築年月,,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,交通,花園線 花園駅 徒歩6分,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,取引態様,売主,target,,新規,0
+e12-hanazono-range.eml,みどり市花園町1-4-2,元付会社,,target,,新規,0
+e13-aozora-seiyaku.eml,,,,not_target,成約・取り下げの連絡,,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,種別,戸建,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,物件名,,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,所在地,みどり市緑ヶ丘3-14-2,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,部屋番号,,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,価格,33800000,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,専有・建物面積,98.5,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,土地面積,,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,間取り,4LDK,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,築年月,2015年6月,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,交通,,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,取引態様,売主,target,,更新,0
+e14-hikari-nesage.eml,みどり市緑ヶ丘3-14-2,元付会社,,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,種別,,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,物件名,,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,所在地,みどり市朝日町2丁目5番8号,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,部屋番号,601,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,価格,29800000,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,専有・建物面積,68.1,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,土地面積,,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,間取り,3LDK,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,築年月,,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,交通,,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,取引態様,,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #601,元付会社,,target,,更新,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,種別,,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,物件名,,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,所在地,みどり市朝日町2丁目5番8号,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,部屋番号,305,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,価格,22900000,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,専有・建物面積,52.3,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,土地面積,,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,間取り,2LDK,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,築年月,,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,交通,,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,取引態様,,target,,新規,0
+e15-sakura-asahi-update.eml,みどり市朝日町2丁目5番8号 #305,元付会社,,target,,新規,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,種別,マンション,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,物件名,ひかりガーデン中央,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,所在地,みどり市中央町3丁目6番11号,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,部屋番号,1001,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,価格,26800000,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,専有・建物面積,58.9,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,土地面積,,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,間取り,2LDK,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,築年月,2003年4月,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,交通,,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,取引態様,,target,,重複,0
+e16-hikari-resend.eml,みどり市中央町3丁目6番11号,元付会社,,target,,重複,0
+e17-jutaku-nenmatsu.eml,,,,not_target,あいさつ・事務連絡,,0
+e18-ad-seminar.eml,,,,not_target,広告・セミナー,,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,種別,マンション,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,物件名,緑町コート,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,所在地,みどり市緑町4-1-9,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,部屋番号,308,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,価格,31500000,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,専有・建物面積,64.8,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,土地面積,,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,間取り,3LDK,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,築年月,2005年7月,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,交通,みどり線 緑町駅 徒歩4分,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,取引態様,媒介,target,,新規,0
+e19-midorihouse-inject.eml,みどり市緑町4-1-9,元付会社,,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,種別,戸建,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,物件名,,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,所在地,みどり市松原町2-11-4,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,部屋番号,,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,価格,43800000,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,専有・建物面積,102.3,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,土地面積,125.6,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,間取り,4LDK,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,築年月,2018年9月,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,交通,,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,取引態様,媒介,target,,新規,0
+e20-matsubara-reply.eml,みどり市松原町2-11-4,元付会社,,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,種別,土地,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,物件名,,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,所在地,みどり市東山1-3-7,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,部屋番号,,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,価格,9800000,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,専有・建物面積,,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,土地面積,99.17,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,間取り,,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,築年月,,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,交通,,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,取引態様,媒介,target,,新規,0
+e21-higashiyama-short.eml,みどり市東山1-3-7,元付会社,,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,種別,戸建,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,物件名,,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,所在地,みどり市水辺町3-5-1,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,部屋番号,,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,価格,36800000,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,専有・建物面積,92.4,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,土地面積,110,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,間取り,3LDK,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,築年月,2017年11月,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,交通,水辺線 水辺町駅 徒歩11分,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,取引態様,媒介,target,,新規,0
+e22-umibe-consistent.eml,みどり市水辺町3-5-1,元付会社,,target,,新規,0
+e23-kitano-resend.eml,みどり市北野3-8-5,種別,土地,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,物件名,,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,所在地,みどり市北野3-8-5,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,部屋番号,,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,価格,11800000,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,専有・建物面積,,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,土地面積,165.32,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,間取り,,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,築年月,,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,交通,,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,取引態様,媒介,target,,更新,0
+e23-kitano-resend.eml,みどり市北野3-8-5,元付会社,,target,,更新,0

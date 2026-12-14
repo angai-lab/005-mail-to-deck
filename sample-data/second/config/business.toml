@@ -1,0 +1,35 @@
+[template]
+path = "template.pptx"
+
+[deck]
+name_field = "f_reqno"
+
+[triage]
+accept_judge = false
+target = "空調設備の工事について、依頼番号と希望納期つきで見積を依頼しているメール"
+
+[[triage.categories]]
+name = "請求・支払いの問い合わせ"
+description = "済んだ工事の請求書や支払いについての問い合わせ"
+needs_human = true
+
+[[triage.categories]]
+name = "営業・広告"
+description = "部材や外注の売り込み、展示会の案内など"
+
+[[triage.categories]]
+name = "あいさつ・事務連絡"
+description = "休みの連絡、担当の変更、礼など"
+
+[transfer]
+columns = [
+  { field = "f_reqno", label = "受付番号" },
+  { field = "f_client", label = "得意先名" },
+  { field = "f_work", label = "区分" },
+  { field = "f_qty", label = "数量" },
+  { field = "f_due", label = "納期" },
+  { field = "f_budget", label = "予算額(円)" },
+]
+
+[lint]
+words = ["見積", "工事", "納期", "予算", "現場", "台数", "依頼番号", "設備", "空調"]

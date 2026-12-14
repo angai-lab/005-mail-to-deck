@@ -1,0 +1,65 @@
+# 項目の定義(2つめの見本。架空の会社「ひばり野設備」の、見積依頼の受付票)
+# 1つめの見本(sample-data/config)と、項目・ひな形・振り分けの種類がすべて違う。プログラムは同じ。
+
+[[field]]
+key = "f_reqno"
+label = "依頼番号"
+type = "text"
+required = true
+identity = true
+anchors = ["依頼番号"]
+max_chars = 16
+
+[[field]]
+key = "f_client"
+label = "依頼元"
+type = "text"
+max_chars = 24
+
+[[field]]
+key = "f_work"
+label = "工事の種類"
+type = "choice"
+required = true
+[field.options]
+"新設" = ["新設", "新規設置"]
+"入替" = ["入替", "入れ替え", "更新工事"]
+"修理" = ["修理", "修繕"]
+
+[[field]]
+key = "f_site"
+label = "現場"
+type = "text"
+max_chars = 30
+
+[[field]]
+key = "f_qty"
+label = "台数"
+type = "integer"
+anchors = ["台数", "数量"]
+min = "1"
+max = "500"
+
+[[field]]
+key = "f_budget"
+label = "予算"
+type = "money"
+watch = true
+anchors = ["予算"]
+avoid = ["前回", "昨年"]
+min = "10000"
+max = "300000000"
+
+[[field]]
+key = "f_due"
+label = "希望納期"
+type = "date"
+required = true
+watch = true
+anchors = ["納期"]
+
+[[field]]
+key = "f_contact"
+label = "先方の担当"
+type = "text"
+max_chars = 16

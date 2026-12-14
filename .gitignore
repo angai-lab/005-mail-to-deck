@@ -1,0 +1,14 @@
+# 切り出した後は、親のリポジトリの .gitignore が付いて来ない。手順どおりに動かして出来るものを、ここで外す
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+.DS_Store
+# 作業フォルダ(取り込んだメールの中身・台帳・資料が入る)
+work/
+sample-data/*/work/
+sample-data/*-work/

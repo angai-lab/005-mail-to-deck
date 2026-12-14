@@ -1,0 +1,95 @@
+# 項目の定義(架空の会社「みどり台不動産」の、物件の紹介資料)
+# 業務を変えるときは、このフォルダの中身だけを差し替える。
+
+[[field]]
+key = "f_type"
+label = "種別"
+type = "choice"
+required = true
+[field.options]
+"マンション" = ["マンション", "区分"]
+"戸建" = ["戸建", "一戸建て", "一戸建"]
+"土地" = ["土地", "売地"]
+
+[[field]]
+key = "f_name"
+label = "物件名"
+type = "text"
+max_chars = 22
+
+[[field]]
+key = "f_address"
+label = "所在地"
+type = "text"
+required = true
+identity = true
+normalize = "address_ja"
+anchors = ["所在", "住所"]
+max_chars = 30
+
+[[field]]
+key = "f_unit"
+label = "部屋番号"
+type = "text"
+max_chars = 10
+
+[[field]]
+key = "f_price"
+label = "価格"
+type = "money"
+required = true
+watch = true
+anchors = ["価格"]
+avoid = ["旧", "管理費", "修繕", "坪単価", "手付", "月額"]
+min = "1000000"
+max = "5000000000"
+
+[[field]]
+key = "f_floor_area"
+label = "専有・建物面積"
+type = "area"
+anchors = ["専有面積", "建物面積", "延床面積"]
+avoid = ["バルコニー", "土地"]
+min = "5"
+max = "2000"
+
+[[field]]
+key = "f_land_area"
+label = "土地面積"
+type = "area"
+anchors = ["土地面積", "敷地面積"]
+min = "5"
+max = "100000"
+
+[[field]]
+key = "f_layout"
+label = "間取り"
+type = "text"
+max_chars = 12
+
+[[field]]
+key = "f_built"
+label = "築年月"
+type = "text"
+max_chars = 14
+
+[[field]]
+key = "f_access"
+label = "交通"
+type = "text"
+max_chars = 30
+
+[[field]]
+key = "f_deal"
+label = "取引態様"
+type = "choice"
+[field.options]
+"売主" = ["売主"]
+"代理" = ["代理"]
+"媒介" = ["媒介", "仲介"]
+
+[[field]]
+key = "f_sender"
+label = "元付会社"
+type = "text"
+max_chars = 24

@@ -1,0 +1,39 @@
+[template]
+path = "template.pptx"
+
+[deck]
+name_field = "f_name"
+
+[triage]
+# 判定のツール(tools/triage_judge.py)の結果を受け取るなら true。根拠の一節を持たないので、ふだんは受け取らない
+accept_judge = false
+target = "売り出し中の物件を1件以上、所在地と価格つきで案内しているメール"
+
+[[triage.categories]]
+name = "成約・取り下げの連絡"
+description = "前に案内した物件が成約した、または売り止めになった、という連絡"
+needs_human = true
+
+[[triage.categories]]
+name = "広告・セミナー"
+description = "セミナー、サービス、求人などの案内"
+
+[[triage.categories]]
+name = "あいさつ・事務連絡"
+description = "年末年始の休み、担当の変更、資料の受け取りの礼など"
+
+[transfer]
+columns = [
+  { field = "f_type", label = "物件種別" },
+  { field = "f_name", label = "物件名称" },
+  { field = "f_address", label = "所在地" },
+  { field = "f_unit", label = "部屋番号" },
+  { field = "f_price", label = "販売価格(円)" },
+  { field = "f_floor_area", label = "専有・建物面積(㎡)" },
+  { field = "f_land_area", label = "土地面積(㎡)" },
+  { field = "f_layout", label = "間取り" },
+  { field = "f_access", label = "交通" },
+]
+
+[lint]
+words = ["物件", "不動産", "所在地", "価格", "間取り", "マンション", "戸建", "築年", "販売", "専有", "仲介", "媒介"]
